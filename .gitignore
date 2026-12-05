@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iml
+.vscode/
+out/
+
+# Gerados ao rodar o programa
+crm.db
+log.txt
+fotos/
+anexos/
